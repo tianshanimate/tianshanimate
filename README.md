@@ -3,10 +3,10 @@ Heyo. I'm an Animator with 3 Years of experience and expertise in combat animati
 
 Commissioner: r4ccy. on discord<br>
 Project shipped to: https://www.roblox.com/games/16157589894/Televised<br>
-https://youtu.be/D9Y2pQasMf0<br><br>-- Personal Work Examples -- <br><br>https://youtu.be/hPmMleRFmYM<br><br>(https://youtu.be/NIYVIu39zlg)
-https://youtu.be/6VRGkei2rWE
-https://youtu.be/LE2WuoWJs7I
-https://youtu.be/T_UIpssE0Zs
+https://youtu.be/D9Y2pQasMf0<br><br>-- Personal Work Examples -- <br><br>https://youtu.be/hPmMleRFmYM<br><br>https://youtu.be/NIYVIu39zlg<br>
+<br>https://youtu.be/6VRGkei2rWE
+<br>https://youtu.be/LE2WuoWJs7I
+<br>https://youtu.be/T_UIpssE0Zs
 <br><br>-- Workflow --<br><br>I'm well versed in tools like Trello, Jira, Excel, Asana, and Codecks.<br><br>-- Pricing -- <br><br>7.5 USD is my base pricing per animation, scaling to 15 and above based on complexity.
 Bundle Commissions of +10 Animations in a bundle are subject to a -33% discount.
 
