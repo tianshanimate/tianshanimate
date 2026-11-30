@@ -1,7 +1,7 @@
 # 💫 About Me:
 Heyo. I'm an Animator with 3 Years of experience and expertise in combat animations. <br>Currently I strictly animate on Roblox.<br><br>I have an adaptive animation style and can deliver fast.<br><br>I actively communicate with my clients and update them on work status on-the-go.<br><br><br>-- Shipped Work Examples -- <br><br>Commissioner: Zuukle (https://www.youtube.com/@zuukle)<br>Project shipped to: https://www.roblox.com/games/16004121360/Mountfall-Descent<br>https://youtu.be/eLvnl35JF1M
 
-Commissioner: r4ccy. on discord
+Commissioner: r4ccy. on discord<br>
 Project shipped to: https://www.roblox.com/games/16157589894/Televised<br>
 https://youtu.be/D9Y2pQasMf0<br><br>-- Personal Work Examples -- <br><br>https://youtu.be/hPmMleRFmYM<br><br>(https://youtu.be/NIYVIu39zlg)
 https://youtu.be/6VRGkei2rWE
